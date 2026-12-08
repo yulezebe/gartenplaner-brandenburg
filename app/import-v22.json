@@ -1,0 +1,3857 @@
+{
+  "version": 2,
+  "coordinateSystem": "Gartenplaner Brandenburg V19",
+  "zones21": [
+    "01 Hecke",
+    "02 Sichtschutz",
+    "03 Obstgarten",
+    "04 Waldgarten",
+    "05 Ziergarten",
+    "06 Weitere Flächen",
+    "07 Nutzgarten",
+    "08 Hausumgebung",
+    "Nicht zugeordnet"
+  ],
+  "master": [
+    {
+      "id": "P001",
+      "n": "Zaubernuss",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P002",
+      "n": "Winterduftschneeball",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P003",
+      "n": "Winter-Heckenkirsche",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P004",
+      "n": "Kornelkirsche",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P005",
+      "n": "Salweide",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P006",
+      "n": "Schlehe",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P007",
+      "n": "Felsenbirne",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P008",
+      "n": "Judasbaum",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P009",
+      "n": "Gelbhorn",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P010",
+      "n": "Weißdorn",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P011",
+      "n": "Gemeine Berberitze",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P012",
+      "n": "Gemeiner Schneeball",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P013",
+      "n": "Wolliger Schneeball",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P014",
+      "n": "Roter Hartriegel",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P015",
+      "n": "Holunder",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P016",
+      "n": "Faulbaum",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P017",
+      "n": "Besenginster",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P018",
+      "n": "Echte Mispel",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P019",
+      "n": "Hundsrose",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P020",
+      "n": "Rotblättrige Rose",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P021",
+      "n": "Essigrose",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P022",
+      "n": "Pfaffenhütchen",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P023",
+      "n": "Perlmuttstrauch",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P024",
+      "n": "Gewürzstrauch",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P025",
+      "n": "Blasenstrauch",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P026",
+      "n": "Perückenstrauch",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P027",
+      "n": "Blumenhartriegel",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P028",
+      "n": "Duftabelie",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P029",
+      "n": "Blasenbaum",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P030",
+      "n": "Garteneibisch Blue Bird",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P031",
+      "n": "Sieben-Söhne-Strauch",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P032",
+      "n": "Mönchspfeffer",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P033",
+      "n": "Buschklee",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P034",
+      "n": "Japanischer Losbaum",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P035",
+      "n": "Liebesperlenstrauch",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P036",
+      "n": "Wintergrüner Liguster",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P037",
+      "n": "Hainbuche",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P038",
+      "n": "Wacholder",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P039",
+      "n": "Immergrüne Berberitze",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P040",
+      "n": "Eibe",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P041",
+      "n": "Stechpalme Alaska",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P042",
+      "n": "Stechpalme Silver Queen",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P043",
+      "n": "Stechpalme Pyramidalis",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P044",
+      "n": "Stechpalme Heckenfee",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P045",
+      "n": "Gelbe Dotterweide",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P046",
+      "n": "Purpurweide",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P047",
+      "n": "Mandelweide Black Maul",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P048",
+      "n": "Korbweide",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P049",
+      "n": "Perückenstrauch Royal Purple",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P050",
+      "n": "Blasenspiere Diabolo",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P051",
+      "n": "Hartriegel Midwinter Fire",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P052",
+      "n": "Holunder Black Lace",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P053",
+      "n": "Sanddorn Leikora",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P054",
+      "n": "Sanddorn Frugana",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P055",
+      "n": "Sanddorn Pollmix",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P056",
+      "n": "Rote Apfelbeere Brilliantissima",
+      "zone": "01 Hecke",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P057",
+      "n": "Bartblume Heavenly Blue",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P058",
+      "n": "Strauchefeu",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Ausgewählt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P059",
+      "n": "Fingerstrauch Red Ace",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P060",
+      "n": "Japanische Zierquitte",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P061",
+      "n": "Bibernellrose",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P062",
+      "n": "Goldflammen-Spierstrauch Goldflame",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P063",
+      "n": "Färberginster",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P064",
+      "n": "Besenheide",
+      "zone": "01 Hecke",
+      "level": 2,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P065",
+      "n": "Schafgarbe Terracotta",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P066",
+      "n": "Sonnenbraut Moerheim Beauty",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P067",
+      "n": "Sonnenhut ungefüllt",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P068",
+      "n": "Steppensalbei Caradonna",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P069",
+      "n": "Flachblättriger Mannstreu",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P070",
+      "n": "Fetthenne Matrona",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P071",
+      "n": "Wilder Dost",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P072",
+      "n": "Blut-Storchschnabel",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P073",
+      "n": "Sand-Thymian",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P074",
+      "n": "Heidenelke",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P075",
+      "n": "Silber-Wermut",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P076",
+      "n": "Wollziest",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P077",
+      "n": "Präriegras",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P078",
+      "n": "Blauschwingel",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P079",
+      "n": "Haar-Pfriemengras",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P080",
+      "n": "Rutenhirse Shenandoah",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P081",
+      "n": "Schneeglöckchen",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P082",
+      "n": "Winterlinge",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P083",
+      "n": "Elfenkrokusse",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P084",
+      "n": "Wildtulpen",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P085",
+      "n": "Traubenhyazinthen",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P086",
+      "n": "Kugel-Lauch",
+      "zone": "01 Hecke",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P087",
+      "n": "Apfel Hochstamm",
+      "zone": "03 Obstgarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P088",
+      "n": "Birne Hochstamm",
+      "zone": "03 Obstgarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P089",
+      "n": "Quitte",
+      "zone": "03 Obstgarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P090",
+      "n": "Sauerkirsche",
+      "zone": "07 Nutzgarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P091",
+      "n": "Pflaume",
+      "zone": "07 Nutzgarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P092",
+      "n": "Zwetschge",
+      "zone": "07 Nutzgarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P093",
+      "n": "Wurmfarn",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P094",
+      "n": "Tüpfelfarn",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P095",
+      "n": "Frauenfarn",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P096",
+      "n": "Waldheidelbeere",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P097",
+      "n": "Wald-Marbel",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P098",
+      "n": "Wald-Sauerklee",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P099",
+      "n": "Salomonssiegel",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P100",
+      "n": "Buschwindröschen",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P101",
+      "n": "Elfenblumen",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P102",
+      "n": "Wald-Astern",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P103",
+      "n": "Balkan-Storchschnabel",
+      "zone": "04 Waldgarten",
+      "level": 3,
+      "status": "Vorschlag",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P104",
+      "n": "Bleiwurz",
+      "zone": "08 Hausumgebung",
+      "level": 3,
+      "status": "Option – nicht bestätigt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P105",
+      "n": "Steinsame Heavenly Blue",
+      "zone": "08 Hausumgebung",
+      "level": 3,
+      "status": "Option – nicht bestätigt",
+      "season": "Frühjahr",
+      "note": "",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P106",
+      "n": "Hartriegel Sibirica",
+      "zone": "05 Ziergarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "Cornus alba; rote Wintertriebe; feuchtere Wallflanke",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P107",
+      "n": "Hartriegel Anny’s Winter Orange",
+      "zone": "05 Ziergarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "Cornus sanguinea; Alternative Winter Beauty, nicht zusätzlich kaufen",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    },
+    {
+      "id": "P108",
+      "n": "Hartriegel Kesselringii",
+      "zone": "05 Ziergarten",
+      "level": 1,
+      "status": "Ausgewählt",
+      "season": "Winter / Frühjahr",
+      "note": "Cornus alba; einzelner dunkelvioletter Akzent",
+      "qty": "",
+      "price": "",
+      "buy": 0
+    }
+  ],
+  "meta7": {
+    "P001": {
+      "bot": "Hamamelis × intermedia",
+      "height": "2–4",
+      "width": "2–4",
+      "months": [
+        1,
+        2,
+        3
+      ],
+      "color": "gelb/orange",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Winterblüte; Herbst goldrot",
+      "care": "Winterblüte; Herbst goldrot"
+    },
+    "P002": {
+      "bot": "Viburnum × bodnantense",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Duft; geschützter Standort",
+      "care": "Duft; geschützter Standort"
+    },
+    "P003": {
+      "bot": "Lonicera × purpusii",
+      "height": "1.5–2.5",
+      "width": "2–3",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "color": "cremeweiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Winterduft",
+      "care": "Winterduft"
+    },
+    "P004": {
+      "bot": "Cornus mas",
+      "height": "4–7",
+      "width": "3–5",
+      "months": [
+        2,
+        3,
+        4
+      ],
+      "color": "gelb",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Essbare Früchte; frühe Bienenweide",
+      "care": "Essbare Früchte; frühe Bienenweide"
+    },
+    "P005": {
+      "bot": "Salix caprea",
+      "height": "5–10",
+      "width": "4–7",
+      "months": [
+        3,
+        4
+      ],
+      "color": "gelb",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Frühe Kätzchen; groß",
+      "care": "Frühe Kätzchen; groß"
+    },
+    "P006": {
+      "bot": "Prunus spinosa",
+      "height": "2–4",
+      "width": "2–4",
+      "months": [
+        3,
+        4
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Ausläufer; Schlehen; Vogelschutz",
+      "care": "Ausläufer; Schlehen; Vogelschutz"
+    },
+    "P007": {
+      "bot": "Amelanchier ovalis",
+      "height": "2–4",
+      "width": "2–3",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Essbare Früchte; Herbst orange",
+      "care": "Essbare Früchte; Herbst orange"
+    },
+    "P008": {
+      "bot": "Cercis siliquastrum",
+      "height": "4–8",
+      "width": "4–6",
+      "months": [
+        4,
+        5
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Frostschutz jung; geschützter Platz",
+      "care": "Frostschutz jung; geschützter Platz"
+    },
+    "P009": {
+      "bot": "Xanthoceras sorbifolium",
+      "height": "3–5",
+      "width": "2–4",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Durchlässiger Boden; auffällige Blüte",
+      "care": "Durchlässiger Boden; auffällige Blüte"
+    },
+    "P010": {
+      "bot": "Crataegus monogyna",
+      "height": "4–8",
+      "width": "3–5",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Dornen; Vogelnahrung",
+      "care": "Dornen; Vogelnahrung"
+    },
+    "P011": {
+      "bot": "Berberis vulgaris",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        5,
+        6
+      ],
+      "color": "gelb",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Dornen; rote Früchte",
+      "care": "Dornen; rote Früchte"
+    },
+    "P012": {
+      "bot": "Viburnum opulus",
+      "height": "3–4",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Rote Früchte; nicht roh essen",
+      "care": "Rote Früchte; nicht roh essen"
+    },
+    "P013": {
+      "bot": "Viburnum lantana",
+      "height": "3–4",
+      "width": "3–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "cremeweiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Früchte rot bis schwarz",
+      "care": "Früchte rot bis schwarz"
+    },
+    "P014": {
+      "bot": "Cornus sanguinea",
+      "height": "2–4",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Ausläufer; rote Zweige",
+      "care": "Ausläufer; rote Zweige"
+    },
+    "P015": {
+      "bot": "Sambucus nigra",
+      "height": "4–7",
+      "width": "3–5",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "color": "cremeweiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Früchte nur erhitzt; Insekten",
+      "care": "Früchte nur erhitzt; Insekten"
+    },
+    "P016": {
+      "bot": "Frangula alnus",
+      "height": "2–5",
+      "width": "2–4",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "color": "grünlich",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Lange Insektenweide; giftige Früchte",
+      "care": "Lange Insektenweide; giftige Früchte"
+    },
+    "P017": {
+      "bot": "Cytisus scoparius",
+      "height": "1–2",
+      "width": "1–2",
+      "months": [
+        5,
+        6
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Sandboden; giftig; nicht ins alte Holz schneiden",
+      "care": "Sandboden; giftig; nicht ins alte Holz schneiden"
+    },
+    "P018": {
+      "bot": "Mespilus germanica",
+      "height": "3–5",
+      "width": "3–5",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Essbare reife weiche Früchte",
+      "care": "Essbare reife weiche Früchte"
+    },
+    "P019": {
+      "bot": "Rosa canina",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Hagebutten; Dornen",
+      "care": "Hagebutten; Dornen"
+    },
+    "P020": {
+      "bot": "Rosa glauca",
+      "height": "2–3",
+      "width": "1.5–2.5",
+      "months": [
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Blaugraues Laub; Hagebutten",
+      "care": "Blaugraues Laub; Hagebutten"
+    },
+    "P021": {
+      "bot": "Rosa gallica",
+      "height": "1–1.5",
+      "width": "1–2",
+      "months": [
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Ausläufer; duftend",
+      "care": "Ausläufer; duftend"
+    },
+    "P022": {
+      "bot": "Euonymus europaeus",
+      "height": "3–6",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "grünlich",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Herbst rot; stark giftig",
+      "care": "Herbst rot; stark giftig"
+    },
+    "P023": {
+      "bot": "Kolkwitzia amabilis",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        5,
+        6
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Nach Blüte auslichten",
+      "care": "Nach Blüte auslichten"
+    },
+    "P024": {
+      "bot": "Calycanthus floridus",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "color": "bordeaux",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Duft; Samen giftig",
+      "care": "Duft; Samen giftig"
+    },
+    "P025": {
+      "bot": "Colutea arborescens",
+      "height": "2–4",
+      "width": "2–3",
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Blasenfrüchte; giftig",
+      "care": "Blasenfrüchte; giftig"
+    },
+    "P026": {
+      "bot": "Cotinus coggygria",
+      "height": "3–5",
+      "width": "3–5",
+      "months": [
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Rauchartige Fruchtstände; Herbst orange",
+      "care": "Rauchartige Fruchtstände; Herbst orange"
+    },
+    "P027": {
+      "bot": "Cornus kousa",
+      "height": "4–6",
+      "width": "3–5",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Art noch bestätigen; humoser Boden",
+      "care": "Art noch bestätigen; humoser Boden"
+    },
+    "P028": {
+      "bot": "Abelia mosanensis (syn. Zabelia tyaihyonii)",
+      "height": "1.2–2",
+      "width": "1–1.8",
+      "months": [
+        5,
+        6
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Stark duftende Blüte; Herbst orange bis rot; sehr winterhart; Bienen und Hummeln",
+      "care": "Bei Bedarf nach der Blüte schneiden"
+    },
+    "P029": {
+      "bot": "Koelreuteria paniculata",
+      "height": "6–10",
+      "width": "5–8",
+      "months": [
+        7,
+        8
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Großbaum; Lampionfrüchte",
+      "care": "Großbaum; Lampionfrüchte"
+    },
+    "P030": {
+      "bot": "Hibiscus syriacus 'Blue Bird'",
+      "height": "2–3",
+      "width": "1.5–2",
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "color": "blau",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Später Austrieb; warm",
+      "care": "Später Austrieb; warm"
+    },
+    "P031": {
+      "bot": "Heptacodium miconioides",
+      "height": "3–6",
+      "width": "2–4",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Rote Kelche; abblätternde Rinde",
+      "care": "Rote Kelche; abblätternde Rinde"
+    },
+    "P032": {
+      "bot": "Vitex agnus-castus",
+      "height": "1–3",
+      "width": "1–3",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "blau",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Frostgefährdet; warm und trocken",
+      "care": "Frostgefährdet; warm und trocken"
+    },
+    "P033": {
+      "bot": "Lespedeza thunbergii",
+      "height": "1–2",
+      "width": "1.5–2",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Friert zurück; Frühjahrsschnitt",
+      "care": "Friert zurück; Frühjahrsschnitt"
+    },
+    "P034": {
+      "bot": "Clerodendrum trichotomum",
+      "height": "3–5",
+      "width": "3–5",
+      "months": [
+        8,
+        9
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Blaue Früchte; Ausläufer; Frostschutz",
+      "care": "Blaue Früchte; Ausläufer; Frostschutz"
+    },
+    "P035": {
+      "bot": "Callicarpa bodinieri",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "violett",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Violette Früchte; mehrere Pflanzen fördern Ansatz",
+      "care": "Violette Früchte; mehrere Pflanzen fördern Ansatz"
+    },
+    "P036": {
+      "bot": "Ligustrum vulgare 'Atrovirens'",
+      "height": "2–4",
+      "width": "2–3",
+      "months": [
+        6,
+        7
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Wintergrün je nach Frost; giftige Beeren",
+      "care": "Wintergrün je nach Frost; giftige Beeren"
+    },
+    "P037": {
+      "bot": "Carpinus betulus",
+      "height": "10–20",
+      "width": "6–12",
+      "months": [
+        4,
+        5
+      ],
+      "color": "grünlich",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Schnitthecke; trockenes Winterlaub",
+      "care": "Schnitthecke; trockenes Winterlaub"
+    },
+    "P038": {
+      "bot": "Juniperus communis",
+      "height": "2–6",
+      "width": "1–3",
+      "months": [
+        4,
+        5
+      ],
+      "color": "grünlich",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Immergrün; Windbestäubung",
+      "care": "Immergrün; Windbestäubung"
+    },
+    "P039": {
+      "bot": "Berberis julianae",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        5,
+        6
+      ],
+      "color": "gelb",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Artannahme; immergrün; Dornen",
+      "care": "Artannahme; immergrün; Dornen"
+    },
+    "P040": {
+      "bot": "Taxus baccata",
+      "height": "5–15",
+      "width": "4–8",
+      "months": [
+        3,
+        4
+      ],
+      "color": "grünlich",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Schnitthecke; hochgiftig",
+      "care": "Schnitthecke; hochgiftig"
+    },
+    "P041": {
+      "bot": "Ilex aquifolium 'Alaska'",
+      "height": "3–6",
+      "width": "2–3",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Weiblich; rote giftige Früchte",
+      "care": "Weiblich; rote giftige Früchte"
+    },
+    "P042": {
+      "bot": "Ilex aquifolium 'Silver Queen'",
+      "height": "3–6",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Männlich; panaschiert; Bestäuber",
+      "care": "Männlich; panaschiert; Bestäuber"
+    },
+    "P043": {
+      "bot": "Ilex aquifolium 'Pyramidalis'",
+      "height": "4–8",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Kegelform; Fruchtansatz prüfen",
+      "care": "Kegelform; Fruchtansatz prüfen"
+    },
+    "P044": {
+      "bot": "Ilex × meserveae 'Heckenfee'",
+      "height": "2–4",
+      "width": "1–2",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Weiblich; passenden Bestäuber prüfen",
+      "care": "Weiblich; passenden Bestäuber prüfen"
+    },
+    "P045": {
+      "bot": "Salix alba 'Vitellina'",
+      "height": "10–20",
+      "width": "8–12",
+      "months": [
+        4,
+        5
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Gelbe Ruten; als Kopfweide halten",
+      "care": "Gelbe Ruten; als Kopfweide halten"
+    },
+    "P046": {
+      "bot": "Salix purpurea",
+      "height": "2–5",
+      "width": "2–4",
+      "months": [
+        3,
+        4
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Rötliche Flechtruten; jährlich ernten",
+      "care": "Rötliche Flechtruten; jährlich ernten"
+    },
+    "P047": {
+      "bot": "Salix triandra 'Black Maul'",
+      "height": "3–6",
+      "width": "3–5",
+      "months": [
+        4,
+        5
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Flechtruten; jährlich ernten",
+      "care": "Flechtruten; jährlich ernten"
+    },
+    "P048": {
+      "bot": "Salix viminalis",
+      "height": "3–6",
+      "width": "3–5",
+      "months": [
+        3,
+        4
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Flechtruten; jährlich ernten",
+      "care": "Flechtruten; jährlich ernten"
+    },
+    "P049": {
+      "bot": "Cotinus coggygria 'Royal Purple'",
+      "height": "3–4",
+      "width": "3–4",
+      "months": [
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Bordeauxlaub; Herbst rot",
+      "care": "Bordeauxlaub; Herbst rot"
+    },
+    "P050": {
+      "bot": "Physocarpus opulifolius 'Diabolo'",
+      "height": "2–3",
+      "width": "2–3",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Dunkelrotes Laub; auslichten",
+      "care": "Dunkelrotes Laub; auslichten"
+    },
+    "P051": {
+      "bot": "Cornus sanguinea 'Midwinter Fire'",
+      "height": "2–4",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Gelb-orange-rote Wintertriebe; selektiv verjüngen",
+      "care": "Gelb-orange-rote Wintertriebe; selektiv verjüngen"
+    },
+    "P052": {
+      "bot": "Sambucus nigra 'Black Lace'",
+      "height": "2–4",
+      "width": "2–4",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Dunkles Laub; Früchte erhitzen",
+      "care": "Dunkles Laub; Früchte erhitzen"
+    },
+    "P053": {
+      "bot": "Hippophae rhamnoides 'Leikora'",
+      "height": "3–5",
+      "width": "2–4",
+      "months": [
+        3,
+        4
+      ],
+      "color": "grünlich",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Weiblich; orange Früchte; Ausläufer",
+      "care": "Weiblich; orange Früchte; Ausläufer"
+    },
+    "P054": {
+      "bot": "Hippophae rhamnoides 'Frugana'",
+      "height": "2–4",
+      "width": "2–4",
+      "months": [
+        3,
+        4
+      ],
+      "color": "grünlich",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Weiblich; frühe Früchte; Ausläufer",
+      "care": "Weiblich; frühe Früchte; Ausläufer"
+    },
+    "P055": {
+      "bot": "Hippophae rhamnoides 'Pollmix'",
+      "height": "3–5",
+      "width": "2–4",
+      "months": [
+        3,
+        4
+      ],
+      "color": "grünlich",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Männlich; passende Blühgruppe wählen",
+      "care": "Männlich; passende Blühgruppe wählen"
+    },
+    "P056": {
+      "bot": "Aronia arbutifolia 'Brilliantissima'",
+      "height": "2–3",
+      "width": "1.5–2",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Rote Früchte; scharlachroter Herbst",
+      "care": "Rote Früchte; scharlachroter Herbst"
+    },
+    "P057": {
+      "bot": "Caryopteris × clandonensis 'Heavenly Blue'",
+      "height": "0.7–1.2",
+      "width": "0.7–1.2",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "blau",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Bienen; Frühjahrsschnitt",
+      "care": "Bienen; Frühjahrsschnitt"
+    },
+    "P058": {
+      "bot": "Hedera helix 'Arborescens'",
+      "height": "1–2",
+      "width": "1–2",
+      "months": [
+        9,
+        10
+      ],
+      "color": "grünlich",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Immergrün; späte Insektenweide; giftig",
+      "care": "Immergrün; späte Insektenweide; giftig"
+    },
+    "P059": {
+      "bot": "Dasiphora fruticosa 'Red Ace'",
+      "height": "0.5–0.8",
+      "width": "0.8–1",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "color": "orange",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Lange Blüte; Farbe hitzeabhängig",
+      "care": "Lange Blüte; Farbe hitzeabhängig"
+    },
+    "P060": {
+      "bot": "Chaenomeles japonica",
+      "height": "0.8–1.2",
+      "width": "1–2",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "color": "rot",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Dornen; aromatische Kochfrüchte",
+      "care": "Dornen; aromatische Kochfrüchte"
+    },
+    "P061": {
+      "bot": "Rosa spinosissima",
+      "height": "0.5–1.5",
+      "width": "1–2",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Ausläufer; schwarze Hagebutten",
+      "care": "Ausläufer; schwarze Hagebutten"
+    },
+    "P062": {
+      "bot": "Spiraea japonica 'Goldflame'",
+      "height": "0.6–1",
+      "width": "0.8–1.2",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Goldroter Austrieb",
+      "care": "Goldroter Austrieb"
+    },
+    "P063": {
+      "bot": "Genista tinctoria",
+      "height": "0.3–0.8",
+      "width": "0.5–1",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Magerboden; giftig",
+      "care": "Magerboden; giftig"
+    },
+    "P064": {
+      "bot": "Calluna vulgaris",
+      "height": "0.2–0.5",
+      "width": "0.3–0.5",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Saurer Boden; immergrün",
+      "care": "Saurer Boden; immergrün"
+    },
+    "P065": {
+      "bot": "Achillea 'Terracotta'",
+      "height": "0.6–0.9",
+      "width": "0.4–0.6",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "color": "orange",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Insekten; Samenstände",
+      "care": "Insekten; Samenstände"
+    },
+    "P066": {
+      "bot": "Helenium 'Moerheim Beauty'",
+      "height": "0.9–1.2",
+      "width": "0.5–0.7",
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "color": "rot",
+      "light": "Sonne",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Nicht austrocknen lassen",
+      "care": "Nicht austrocknen lassen"
+    },
+    "P067": {
+      "bot": "Echinacea purpurea",
+      "height": "0.7–1.2",
+      "width": "0.4–0.6",
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Ungefüllte Sorte wählen; Samenstände",
+      "care": "Ungefüllte Sorte wählen; Samenstände"
+    },
+    "P068": {
+      "bot": "Salvia nemorosa 'Caradonna'",
+      "height": "0.4–0.6",
+      "width": "0.3–0.5",
+      "months": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "color": "violett",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Nachblüte nach Schnitt",
+      "care": "Nachblüte nach Schnitt"
+    },
+    "P069": {
+      "bot": "Eryngium planum",
+      "height": "0.6–1",
+      "width": "0.4–0.6",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "blau",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Insekten; trockene Samenstände",
+      "care": "Insekten; trockene Samenstände"
+    },
+    "P070": {
+      "bot": "Hylotelephium 'Matrona'",
+      "height": "0.5–0.7",
+      "width": "0.4–0.6",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Winterstruktur; Insekten",
+      "care": "Winterstruktur; Insekten"
+    },
+    "P071": {
+      "bot": "Origanum vulgare",
+      "height": "0.3–0.6",
+      "width": "0.4–0.6",
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Küchenkraut; Insekten",
+      "care": "Küchenkraut; Insekten"
+    },
+    "P072": {
+      "bot": "Geranium sanguineum",
+      "height": "0.2–0.4",
+      "width": "0.4–0.6",
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Bodendecker",
+      "care": "Bodendecker"
+    },
+    "P073": {
+      "bot": "Thymus serpyllum",
+      "height": "0.05–0.15",
+      "width": "0.2–0.4",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Sandboden; Insekten",
+      "care": "Sandboden; Insekten"
+    },
+    "P074": {
+      "bot": "Dianthus deltoides",
+      "height": "0.1–0.25",
+      "width": "0.2–0.3",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Magerer Sandboden",
+      "care": "Magerer Sandboden"
+    },
+    "P075": {
+      "bot": "Artemisia schmidtiana",
+      "height": "0.2–0.4",
+      "width": "0.3–0.5",
+      "months": [
+        7,
+        8
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Artannahme; Silberlaub; Drainage",
+      "care": "Artannahme; Silberlaub; Drainage"
+    },
+    "P076": {
+      "bot": "Stachys byzantina",
+      "height": "0.2–0.5",
+      "width": "0.4–0.6",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Silberlaub; Wollbienen",
+      "care": "Silberlaub; Wollbienen"
+    },
+    "P077": {
+      "bot": "Schizachyrium scoparium",
+      "height": "0.6–1.2",
+      "width": "0.4–0.6",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "braun",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Artannahme; Herbst kupfer; Winterstruktur",
+      "care": "Artannahme; Herbst kupfer; Winterstruktur"
+    },
+    "P078": {
+      "bot": "Festuca glauca",
+      "height": "0.2–0.4",
+      "width": "0.2–0.3",
+      "months": [
+        6,
+        7
+      ],
+      "color": "grünlich",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Blaugraue Horste",
+      "care": "Blaugraue Horste"
+    },
+    "P079": {
+      "bot": "Stipa capillata",
+      "height": "0.4–0.8",
+      "width": "0.3–0.5",
+      "months": [
+        7,
+        8
+      ],
+      "color": "cremeweiß",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Durchlässig; Winterstruktur",
+      "care": "Durchlässig; Winterstruktur"
+    },
+    "P080": {
+      "bot": "Panicum virgatum 'Shenandoah'",
+      "height": "0.8–1.2",
+      "width": "0.5–0.8",
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Rotes Herbstlaub; Winterstruktur",
+      "care": "Rotes Herbstlaub; Winterstruktur"
+    },
+    "P081": {
+      "bot": "Galanthus nivalis",
+      "height": "0.1–0.2",
+      "width": "0.1",
+      "months": [
+        2,
+        3
+      ],
+      "color": "weiß",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Verwildert; giftig",
+      "care": "Verwildert; giftig"
+    },
+    "P082": {
+      "bot": "Eranthis hyemalis",
+      "height": "0.05–0.15",
+      "width": "0.1",
+      "months": [
+        2,
+        3
+      ],
+      "color": "gelb",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Frühblüher; giftig",
+      "care": "Frühblüher; giftig"
+    },
+    "P083": {
+      "bot": "Crocus tommasinianus",
+      "height": "0.08–0.15",
+      "width": "0.1",
+      "months": [
+        2,
+        3
+      ],
+      "color": "violett",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Frühe Bienenweide",
+      "care": "Frühe Bienenweide"
+    },
+    "P084": {
+      "bot": "Tulipa sylvestris",
+      "height": "0.2–0.4",
+      "width": "0.1",
+      "months": [
+        4,
+        5
+      ],
+      "color": "gelb",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Artannahme; Zwiebeln giftig",
+      "care": "Artannahme; Zwiebeln giftig"
+    },
+    "P085": {
+      "bot": "Muscari armeniacum",
+      "height": "0.1–0.25",
+      "width": "0.1",
+      "months": [
+        4,
+        5
+      ],
+      "color": "blau",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Verwildert",
+      "care": "Verwildert"
+    },
+    "P086": {
+      "bot": "Allium sphaerocephalon",
+      "height": "0.5–0.9",
+      "width": "0.15",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "color": "bordeaux",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Insekten; trockene Samenstände",
+      "care": "Insekten; trockene Samenstände"
+    },
+    "P087": {
+      "bot": "Malus domestica",
+      "height": "6–10",
+      "width": "5–9",
+      "months": [
+        4,
+        5
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Hochstamm; Sorte und Befruchter offen",
+      "care": "Hochstamm; Sorte und Befruchter offen"
+    },
+    "P088": {
+      "bot": "Pyrus communis",
+      "height": "8–12",
+      "width": "5–8",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Hochstamm; Sorte und Befruchter offen",
+      "care": "Hochstamm; Sorte und Befruchter offen"
+    },
+    "P089": {
+      "bot": "Cydonia oblonga",
+      "height": "3–5",
+      "width": "3–5",
+      "months": [
+        5,
+        6
+      ],
+      "color": "rosa",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Geschützt; Sorte offen",
+      "care": "Geschützt; Sorte offen"
+    },
+    "P090": {
+      "bot": "Prunus cerasus",
+      "height": "3–6",
+      "width": "3–5",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Unterlage und Sorte offen",
+      "care": "Unterlage und Sorte offen"
+    },
+    "P091": {
+      "bot": "Prunus domestica",
+      "height": "4–8",
+      "width": "4–6",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Pflaume; Sorte offen",
+      "care": "Pflaume; Sorte offen"
+    },
+    "P092": {
+      "bot": "Prunus domestica subsp. domestica",
+      "height": "4–8",
+      "width": "4–6",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Sonne",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Zwetschge; Sorte offen",
+      "care": "Zwetschge; Sorte offen"
+    },
+    "P093": {
+      "bot": "Dryopteris filix-mas",
+      "height": "0.6–1.2",
+      "width": "0.6–0.9",
+      "months": [],
+      "color": "keine",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Farn; Sporen statt Blüten; giftig",
+      "care": "Farn; Sporen statt Blüten; giftig"
+    },
+    "P094": {
+      "bot": "Polypodium vulgare",
+      "height": "0.2–0.4",
+      "width": "0.3–0.5",
+      "months": [],
+      "color": "keine",
+      "light": "Halbschatten / Schatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Farn; wintergrün; Sporen",
+      "care": "Farn; wintergrün; Sporen"
+    },
+    "P095": {
+      "bot": "Athyrium filix-femina",
+      "height": "0.6–1.2",
+      "width": "0.5–0.8",
+      "months": [],
+      "color": "keine",
+      "light": "Halbschatten / Schatten",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Farn; feucht; Sporen",
+      "care": "Farn; feucht; Sporen"
+    },
+    "P096": {
+      "bot": "Vaccinium myrtillus",
+      "height": "0.2–0.5",
+      "width": "0.3–0.6",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "color": "rosa",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Saurer Boden; essbare Beeren",
+      "care": "Saurer Boden; essbare Beeren"
+    },
+    "P097": {
+      "bot": "Luzula sylvatica",
+      "height": "0.3–0.6",
+      "width": "0.4–0.6",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "color": "braun",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Wintergrün; Waldstruktur",
+      "care": "Wintergrün; Waldstruktur"
+    },
+    "P098": {
+      "bot": "Oxalis acetosella",
+      "height": "0.05–0.15",
+      "width": "0.2",
+      "months": [
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Waldteppich; oxalsäurehaltig",
+      "care": "Waldteppich; oxalsäurehaltig"
+    },
+    "P099": {
+      "bot": "Polygonatum multiflorum",
+      "height": "0.4–0.8",
+      "width": "0.3–0.5",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Giftige Beeren",
+      "care": "Giftige Beeren"
+    },
+    "P100": {
+      "bot": "Anemone nemorosa",
+      "height": "0.1–0.25",
+      "width": "0.2",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "color": "weiß",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Frühjahrsgeophyt; giftig",
+      "care": "Frühjahrsgeophyt; giftig"
+    },
+    "P101": {
+      "bot": "Epimedium × perralchicum",
+      "height": "0.2–0.4",
+      "width": "0.4–0.6",
+      "months": [
+        4,
+        5
+      ],
+      "color": "gelb",
+      "light": "Halbschatten / Schatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Artannahme; wintergrün",
+      "care": "Artannahme; wintergrün"
+    },
+    "P102": {
+      "bot": "Eurybia divaricata",
+      "height": "0.4–0.7",
+      "width": "0.4–0.6",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "weiß",
+      "light": "Halbschatten / Schatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Wald-Aster; Insekten",
+      "care": "Wald-Aster; Insekten"
+    },
+    "P103": {
+      "bot": "Geranium macrorrhizum",
+      "height": "0.25–0.4",
+      "width": "0.4–0.6",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "color": "rosa",
+      "light": "Sonne bis Halbschatten",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Duftlaub; Bodendecker",
+      "care": "Duftlaub; Bodendecker"
+    },
+    "P104": {
+      "bot": "Ceratostigma plumbaginoides",
+      "height": "0.2–0.4",
+      "width": "0.3–0.5",
+      "months": [
+        8,
+        9,
+        10
+      ],
+      "color": "blau",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Rote Herbstfarbe; Option; Winterschutz",
+      "care": "Rote Herbstfarbe; Option; Winterschutz"
+    },
+    "P105": {
+      "bot": "Lithodora diffusa 'Heavenly Blue'",
+      "height": "0.1–0.2",
+      "width": "0.3–0.5",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "color": "blau",
+      "light": "Sonne",
+      "water": "Eher trocken, Anwuchs wässern",
+      "autumn": "Option; sauer und wintergeschützt",
+      "care": "Option; sauer und wintergeschützt"
+    },
+    "P106": {
+      "bot": "Cornus alba 'Sibirica'",
+      "height": "2–3",
+      "width": "2–5",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Scharlachrote Wintertriebe; Ausläufer",
+      "care": "Scharlachrote Wintertriebe; Ausläufer"
+    },
+    "P107": {
+      "bot": "Cornus sanguinea 'Anny’s Winter Orange'",
+      "height": "1.5–3",
+      "width": "1.5–3",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Mäßig frisch, bei Trockenheit wässern",
+      "autumn": "Orange Wintertriebe; Winter Beauty als Einkaufsalternative",
+      "care": "Orange Wintertriebe; Winter Beauty als Einkaufsalternative"
+    },
+    "P108": {
+      "bot": "Cornus alba 'Kesselringii'",
+      "height": "2–3",
+      "width": "2–4",
+      "months": [
+        5,
+        6
+      ],
+      "color": "weiß",
+      "light": "Sonne bis Halbschatten",
+      "water": "Frisch bis feucht, regelmäßig wässern",
+      "autumn": "Schwarzviolette Wintertriebe; Ausläufer",
+      "care": "Schwarzviolette Wintertriebe; Ausläufer"
+    }
+  },
+  "alloc": [
+    {
+      "pid": "P001",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P002",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P003",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P004",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P005",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P006",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P007",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P008",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P009",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P010",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P011",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P012",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P013",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P014",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P015",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P016",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P017",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P018",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P019",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P020",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P021",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P022",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P023",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P024",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P025",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P026",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P027",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P028",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P029",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P030",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P031",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P032",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P033",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P034",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P035",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P036",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P037",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P038",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P039",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P040",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P041",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P042",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P043",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P044",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P045",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P046",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P047",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P048",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P049",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P050",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P051",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P052",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P053",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P054",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P055",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P056",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P057",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P058",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P059",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P060",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P061",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P062",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P063",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P064",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P065",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P066",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P067",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P068",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P069",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P070",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P071",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P072",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P073",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P074",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P075",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P076",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P077",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P078",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P079",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P080",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P081",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P082",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P083",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P084",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P085",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P086",
+      "zone": "01 Hecke",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P087",
+      "zone": "03 Obstgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P088",
+      "zone": "03 Obstgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P089",
+      "zone": "03 Obstgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P090",
+      "zone": "07 Nutzgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P091",
+      "zone": "07 Nutzgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P092",
+      "zone": "07 Nutzgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P093",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P094",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P095",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P096",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P097",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P098",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P099",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P100",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P101",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P102",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P103",
+      "zone": "04 Waldgarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Vorschlag"
+    },
+    {
+      "pid": "P104",
+      "zone": "08 Hausumgebung",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Option – nicht bestätigt"
+    },
+    {
+      "pid": "P105",
+      "zone": "08 Hausumgebung",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Option – nicht bestätigt"
+    },
+    {
+      "pid": "P106",
+      "zone": "05 Ziergarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P107",
+      "zone": "05 Ziergarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P108",
+      "zone": "05 Ziergarten",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    },
+    {
+      "pid": "P040",
+      "zone": "02 Sichtschutz",
+      "qty": 0,
+      "buy": 0,
+      "price": "",
+      "note": "",
+      "planStatus": "Ausgewählt"
+    }
+  ],
+  "items": [],
+  "plants": [],
+  "scale": 22
+}
