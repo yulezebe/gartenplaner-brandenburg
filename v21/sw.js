@@ -1,0 +1,1 @@
+const C='garden-v21-1';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./v20.js','./ui21.js','./manifest.webmanifest','./icon.svg']))));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))});
