@@ -1,6 +1,6 @@
 (()=>{
 const copy=x=>JSON.parse(JSON.stringify(x)), key='GartenplanerV21-project-index', read=()=>JSON.parse(localStorage.getItem(key)||'{"active":"default","projects":{"default":"Mein Garten"}}'), db=read();
-const panel=document.createElement('section');panel.style.cssText='background:#e8efdf;padding:12px;border-radius:8px;margin:8px 0';document.querySelector('header').after(panel);
+const panel=document.createElement('section');panel.style.cssText='background:#e8efdf;color:#17231c;padding:12px;border-radius:8px;margin:8px 0';document.querySelector('header').after(panel);
 function add(tag,t,p=panel){let e=document.createElement(tag);e.textContent=t;p.append(e);return e}function btn(t,f,p=panel){let e=add('button',t,p);e.type='button';e.onclick=f;return e}
 function download(d,n){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function store(){localStorage.setItem(key,JSON.stringify(db))}function switchTo(id){persist7();db.active=id;store();location.reload()}
@@ -9,7 +9,7 @@ const catalogKey='GartenplanerV21-catalog';function catalog(){return {master:cop
 try{let c=JSON.parse(localStorage.getItem(catalogKey)||'null');if(c){for(let r of c.master)if(!master.some(x=>x.id===r.id)){master.push(r);meta7[r.id]=c.meta7[r.id]}}}catch(e){}
 const persist=persist7;persist7=function(){persist();try{localStorage.setItem(catalogKey,JSON.stringify(catalog()))}catch(e){console.warn(e)}};
 btn('Neues Projekt',()=>{let n=prompt('Projektname');if(!n?.trim())return;let id=String(Date.now());localStorage.setItem('GartenplanerV21-test-'+id,JSON.stringify(blank()));db.projects[id]=n.trim();switchTo(id)});
-btn('Sicherung',()=>download(state7(),db.projects[db.active]+'.json'));
+btn('Sicherung',()=>download(state7(),db.projects[db.active]+'.json'));let restoreInput=add('input','');restoreInput.type='file';restoreInput.accept='.json,application/json';restoreInput.hidden=true;btn('Projekt laden',()=>restoreInput.click());restoreInput.onchange=async()=>{try{let d=JSON.parse(await restoreInput.files[0].text());if(!valid7(d))throw Error('Keine gültige Projektdatei');if(!confirm('Aktuelles Projekt durch die Datei ersetzen?'))return;localStorage.setItem(key7,JSON.stringify(d));location.reload()}catch(e){alert('Import fehlgeschlagen: '+e.message)}finally{restoreInput.value=''}};
 btn('Zurücksetzen',()=>{if(!confirm('Projekt leeren? Pflanzenkatalog bleibt.'))return;download(state7(),'Sicherung.json');localStorage.setItem(key7,JSON.stringify(blank()));location.reload()});
 btn('Projekt löschen',()=>{if(Object.keys(db.projects).length<2)return alert('Mindestens ein Projekt behalten.');if(!confirm('Projekt löschen?'))return;download(state7(),'Sicherung.json');localStorage.removeItem(key7);delete db.projects[db.active];db.active=Object.keys(db.projects)[0];store();location.reload()});
 let gps=add('div',''), kind=add('select','',gps);kind.add(new Option('Linie','line'));kind.add(new Option('Fläche','area'));let pts=[],watch=null,proposal=null;let status=add('div','GPS bereit',gps);
